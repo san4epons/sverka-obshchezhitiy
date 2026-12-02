@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><meta name="theme-color" content="#193954">
+<title>Сверка списков общежитий</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+</head><body>
+<header class="mast"><div class="wrap mast-inner"><a class="brand" href="#top" aria-label="Общежития, в начало"><span class="sign" aria-hidden="true"><i></i><i></i><i></i></span>Общежития</a><span class="mast-line"></span><span>Учёт проживающих</span></div></header>
+<main class="wrap" id="top">
+<h1>Сверка проживающих</h1>
+<p class="lead">Выберите актуальный список одного общежития. Добавьте те отчёты за месяц, которые у вас есть.</p>
+<div class="workspace">
+<section class="input-panel" id="upload-panel" aria-label="Исходные файлы">
+<h2>Список общежития</h2>
+<div class="source" data-role="base"></div>
+<hr><h2>Отчёты за месяц</h2>
+<div class="monthly">
+<div class="source" data-role="dismiss"></div>
+<div class="source" data-role="leave"></div>
+<div class="source" data-role="transfer"></div>
+</div>
+<div class="action"><button id="run" class="primary" disabled>Сверить списки</button><span id="ready" role="status"></span></div>
+</section>
+<section class="input-panel" id="completed" hidden>
+<h2>Файлы этой сверки</h2><dl class="source-summary" id="source-summary"></dl>
+</section>
+<aside class="ledger" aria-labelledby="ledger-title">
+<h2 id="ledger-title">Итог сверки</h2>
+<div class="big"><strong id="remaining">—</strong><span>остались в списке</span></div>
+<dl id="counts"><div><dt>В исходной базе</dt><dd id="total">—</dd></div><div><dt>Отчислены</dt><dd id="n-dismiss">—</dd></div><div><dt>Академический отпуск</dt><dd id="n-leave">—</dd></div><div><dt>Переводы</dt><dd id="n-transfer">—</dd></div></dl>
+<p class="ledger-note">Совпадение с отчётом об отчислении, академическом отпуске или переводе исключает студента из списка «Остались», даже если дата не указана.</p>
+</aside>
+</div>
+<section id="results" class="results" hidden aria-labelledby="lists-title">
+<header class="result-head"><h2 id="lists-title">Списки студентов</h2><div class="result-actions"><button class="secondary" id="new-run">Новая сверка</button><button class="primary" id="download">Скачать Excel</button></div></header>
+<div id="review-note" role="status"></div><div id="switcher" class="tabs" aria-label="Списки студентов"></div>
+<div id="list-meta" class="list-meta"></div>
+<div class="scroll"><table id="table"></table></div>
+<div id="empty" class="empty" hidden></div>
+</section>
+<footer id="processing-note"></footer>
+<p id="notice" role="status"></p>
+</main>
+<script src="app.js"></script>
+</body></html>
