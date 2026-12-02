@@ -3,7 +3,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light"><meta name="theme-color" content="#193954">
 <title>Сверка списков общежитий</title>
-<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css?v=252fcbb1cc74">
 </head><body>
 <header class="mast"><div class="wrap mast-inner"><a class="brand" href="#top" aria-label="Общежития, в начало"><span class="sign" aria-hidden="true"><i></i><i></i><i></i></span>Общежития</a><span class="mast-line"></span><span>Учёт проживающих</span></div></header>
 <main class="wrap" id="top">
@@ -33,13 +33,18 @@
 </div>
 <section id="results" class="results" hidden aria-labelledby="lists-title">
 <header class="result-head"><h2 id="lists-title">Списки студентов</h2><div class="result-actions"><button class="secondary" id="new-run">Новая сверка</button><button class="primary" id="download">Скачать Excel</button></div></header>
+<div id="result-filters" class="result-filters" role="group" aria-label="Фильтры списков" hidden>
+  <div id="filter-fields" class="filter-fields"></div>
+  <button id="reset-filters" class="link" type="button" disabled>Сбросить фильтры</button>
+</div>
 <div id="review-note" role="status"></div><div id="switcher" class="tabs" aria-label="Списки студентов"></div>
 <div id="list-meta" class="list-meta"></div>
+<p id="visible-count" role="status" hidden></p>
 <div class="scroll"><table id="table"></table></div>
 <div id="empty" class="empty" hidden></div>
 </section>
 <footer id="processing-note"></footer>
 <p id="notice" role="status"></p>
 </main>
-<script src="app.js"></script>
+<script src="app.js?v=cb7efa619233"></script>
 </body></html>
